@@ -36,5 +36,3 @@ For `6 x 6` to `8 x 8` grids, combining line-level subset precomputation with MR
 ## License
 
 MIT — algorithm notes for puzzle enthusiasts and developers.
-
-- [Generating Balanced Sumbreak Practice Grids](https://fenglq02.github.io/sumbreak-constraint-solver-notes/unlimited-practice-generator.html) — Reverse construction, branching targets, and client-side difficulty gating.
